@@ -1,0 +1,4 @@
+/race-tracker.db
+/race-tracker.db-*
+/frontend/dist/
+/frontend/elm-stuff/
